@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobGenie AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>JobGenie AI</h1>
+        <p>Your personal AI assistant for automated job applications.</p>
+    </header>
+
+    <main class="container">
+
+        <section id="skill-input-section" class="card">
+            <h2>Step 1: Enter Your Skills</h2>
+            <form id="skill-form">
+                <div class="form-group">
+                    <label for="skills">Enter your key skills (e.g., Python, SQL, Canva):</label>
+                    <input type="text" id="skills" name="skills" placeholder="Enter skills separated by commas" required>
+                </div>
+                <button type="submit" class="btn">Search Jobs</button>
+            </form>
+        </section>
+
+        <section id="job-listings-section" class="card hidden">
+            <h2>Step 2: Suggested Jobs</h2>
+            <div id="job-listings-container" class="job-listings">
+                <p class="placeholder-text">Searching for jobs...</p>
+            </div>
+        </section>
+
+        <section id="application-form-section" class="card hidden">
+            <h2>Step 3: Upload Resume and Submit</h2>
+            <form id="application-form">
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="resume">Upload Resume (PDF only):</label>
+                    <input type="file" id="resume" name="resume" accept=".pdf" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Application</button>
+            </form>
+        </section>
+
+        <p id="status-message" class="status-message"></p>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
